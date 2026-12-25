@@ -15,13 +15,13 @@ let package = Package(
         .library(name: "OpenID Connect", targets: ["OpenID Connect"])
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-codes/openid", branch: "main")
+        .package(url: "https://github.com/rule-codes/openid-publications", branch: "main")
     ],
     targets: [
         .target(
             name: "OpenID Connect",
             dependencies: [
-                .product(name: "OpenID", package: "openid")
+                .product(name: "OpenID", package: "openid-publications")
             ]
 
         ),
