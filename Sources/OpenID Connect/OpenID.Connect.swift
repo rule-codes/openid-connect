@@ -1,5 +1,5 @@
 public import OpenID
 
 extension OpenID {
-    @frozen public enum Connect {}
+    public enum Connect {}
 }
